@@ -2,7 +2,7 @@
 
 These files belong to [PeleVideoEditor](https://app.pelegsoft.com/pve/), a video editor for Windows. **You do not need to download them by
 hand.** The program offers the one it needs, shows how big it is, downloads it after you agree, checks its signature and installs it
-(Help > Subtitles, transcription and translation).
+(Help > Speech and translation models).
 
 Each `.pvepack` is signed. The program refuses a file that was changed. By hand: download one, and choose "Install from a file" in the same window.
 
